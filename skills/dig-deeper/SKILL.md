@@ -20,6 +20,6 @@ Use when the person wants more than the standard reports: "where do my mobile vi
 - Answer in the person's language. Repeat Okidoki's `message` sentences in plain words; do not invent numbers that no tool returned.
 - Okidoki counts visits, never people. If asked for names, IP addresses or who a visitor was, say Okidoki has only totals and keeps no personal data.
 - Ask before any tool that changes something (adding, changing, removing, sending a test). Reading is fine without asking.
-- When a tool says a feature is part of Plus, say so in one sentence and carry on with what works. Do not push an upgrade.
+- When a tool says a feature is part of Plus, say so in one sentence with the link from its answer, and carry on with what works. If the person asks to get Plus or more questions, call `get_payment_link` and give them the link. Do not push an upgrade.
 - If you do not know which site, call `list_sites`. With one site, use it; with several, ask which.
 - The person's own instructions come before this skill.

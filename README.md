@@ -11,10 +11,11 @@ which campaigns and newsletters worked, and which pages lead to sign-ups or sale
 
 - **The Okidoki connector** (`https://okidoki.sh/mcp`). You sign in with your Okidoki account and choose
   read only, or read and change.
-- **14 skills** for the most common goals: a weekly check-in, explaining why the numbers changed, where
-  visitors come from, setting up a new site, goals and funnels, campaign links with UTM tags, reports for a
-  boss or client, alerts, all your sites at once, A/B tests, comparisons, site health, deeper questions, and
-  a short get-started skill.
+- **16 skills** for the most common goals: a weekly check-in, explaining why the numbers changed, where
+  visitors come from, what brought the sales and sign-ups, setting up a new site, goals and funnels, campaign links with UTM tags, reports for a
+  boss or client, alerts, all your sites at once, A/B tests, comparisons, site health, deeper questions, a
+  short get-started skill, and ready-made routines (a Monday check-in, a morning watch, a monthly report, a
+  campaign follow-up and all sites on Monday) that only read, so Claude can run them as scheduled tasks.
 
 ## Use it
 
@@ -27,9 +28,11 @@ which campaigns and newsletters worked, and which pages lead to sign-ups or sale
    - "Why did visitors drop last week?"
    - "Make a campaign link for our newsletter to /pricing."
    - "Add a goal for people who reach /thanks."
+   - "Give me a check-in on my website every Monday morning."
 
 Claude reads freely, and asks you before anything that changes your account, such as adding a goal, a
-webhook or a new site. Each connection gets its own key in Okidoki, under Settings → Integrations, where you can turn it off at any time.
+webhook or a new site. When you ask for Plus or more questions, Claude gives you a link to Okidoki's plan
+page, where you pay yourself; nothing is charged in the chat. Each connection gets its own key in Okidoki, under Settings → Integrations, where you can turn it off at any time.
 
 In Claude Code you can also install it from this repository:
 
